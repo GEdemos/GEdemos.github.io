@@ -17,7 +17,7 @@ Announcements:
   scrollable: true
   limit: 5
 
-latest_posts:
+Latest_posts:
   enabled: false # mettez true lorsque vous aurez publié des billets de blog
   scrollable: true
   limit: 3

@@ -5,7 +5,7 @@ permalink: /
 subtitle: PhD Candidate in Economics • Department of Economics, <a href='https://ulaval.ca'>Université Laval</a>
 
 profile:
-  align: right
+  align: left
   image: photo_keg.jpg
   image_circular: true # crops the image to make it circular
   more_info: >

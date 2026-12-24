@@ -7,7 +7,7 @@ subtitle: PhD Candidate in Economics • Department of Economics, <a href='https
 profile:
   align: left
   image: photo_keg.jpg
-  image_circular: true # crops the image to make it circular
+  image_circular: false # crops the image to make it circular
   more_info: >
     <p>Department of Economics</p>
     <p>Pavillon J.-A.-DeSève</p>

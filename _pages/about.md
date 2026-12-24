@@ -4,21 +4,21 @@ title: about
 permalink: /
 subtitle: PhD Candidate in Economics
 
-Profile:
+profile:
   align: right
   image: photo_keg.jpg
   image_circular: false # crops the image to make it circular
- 
-Selected_papers: true # includes a list of papers marked as "selected={true}"
-Social: true # includes social icons at the bottom of the page
 
-Announcements:
-  enabled: false # mettez true lorsque vous aurez des annonces à publier
+selected_papers: true # includes a list of papers marked as "selected={true}"
+social: true # includes social icons at the bottom of the page
+
+announcements:
+  enabled: false
   scrollable: true
   limit: 5
 
-Latest_posts:
-  enabled: false # mettez true lorsque vous aurez publié des billets de blog
+latest_posts:
+  enabled: false
   scrollable: true
   limit: 3
 ---

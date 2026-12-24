@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Candidate in Economics • Department of Economics, <a href='https://www.fss.ulaval.ca/economique'>Université Laval</a>
+subtitle: PhD Candidate in Economics • Department of Economics, <a href='https://www.fss.ulaval.ca'>Université Laval</a>
 
 profile:
   align: right

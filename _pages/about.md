@@ -5,7 +5,7 @@ permalink: /
 subtitle: PhD Candidate in Economics • Department of Economics, <a href='https://www.fss.ulaval.ca/economique'>Université Laval</a>
 
 profile:
-  align: left
+  align: right
   image: photo_keg.jpg
   image_circular: false # crops the image to make it circular
   more_info: >

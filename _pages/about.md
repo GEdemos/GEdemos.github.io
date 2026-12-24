@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Candidate in Economics • Department of Economics
+subtitle: PhD Candidate in Economics
 
 Profile:
   align: right

@@ -2,17 +2,17 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Candidate in Economics • Department of Economics, <a href='https://www.fss.ulaval.ca'>Université Laval</a>
+subtitle: PhD Candidate in Economics • Department of Economics
 
-profile:
+Profile:
   align: right
   image: photo_keg.jpg
   image_circular: false # crops the image to make it circular
  
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+Selected_papers: true # includes a list of papers marked as "selected={true}"
+Social: true # includes social icons at the bottom of the page
 
-announcements:
+Announcements:
   enabled: false # mettez true lorsque vous aurez des annonces à publier
   scrollable: true
   limit: 5

@@ -28,3 +28,10 @@ Welcome to my academic website. I am a PhD candidate in Economics at [Universit√
 My research interests lie in **Macroeconomics**, **Monetary Policy**, and **Inflation Expectations**. In my doctoral thesis, I study how economic agents form expectations and how these dynamics influence monetary policy transmission.
 
 Feel free to explore my [research](/publications/) and my [CV](/cv/), or reach out via email for any questions or potential collaborations.
+
+<style>
+  .social .contact-icons {
+    font-size: 2rem !important;
+  }
+</style>
+

@@ -6,8 +6,8 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: #Komi Edem Gatovo
 middle_name: 
 last_name: Komi Edem Gatovo
-contact_note: >
-  Feel free to reach out via email for any questions regarding my research or potential collaborations.
+contact_note: #>
+  #Feel free to reach out via email for any questions regarding my research or potential collaborations.
 description: >
   Personal academic website of Komi Edem Gatovo, PhD Candidate in Economics.
 footer_text: #>

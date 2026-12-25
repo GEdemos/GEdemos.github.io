@@ -28,31 +28,56 @@ My research interests lie in **Macroeconomics**, **Monetary Policy**, and **Infl
 Feel free to explore my [research](/publications/) and my [CV](/cv/), or reach out via email for any questions or potential collaborations.
 
 <style>
-  .social .contact-icons {
+  /* 1. Réduire les marges blanches de part et d'autre de la page */
+  .container, div.mx-auto {
+    max-width: 1150px !important;
+  }
+
+  /* 2. Supprimer le décalage en alignant la photo avec votre nom et ajuster sa taille */
+  @media (min-width: 768px) {
+    .profile {
+      width: 210px !important;
+      margin-top: -4.8rem !important;
+    }
+    .profile figure {
+      margin-top: 0 !important;
+    }
+  }
+
+  /* 3. Taille et vraies couleurs officielles des icônes */
+  .contact-icons {
     font-size: 2.2rem !important;
   }
-  /* Couleur CV (Rouge PDF) */
-  .social .contact-icons a[href*=".pdf"] i,
-  .social .contact-icons a[title*="CV"] i {
+  .contact-icons a svg {
+    width: 2.2rem !important;
+    height: 2.2rem !important;
+  }
+  /* CV (Rouge PDF) */
+  .contact-icons a[title*="CV" i],
+  .contact-icons a[href*=".pdf"] {
     color: #D32F2F !important;
   }
-  /* Couleur Courriel */
-  .social .contact-icons a[href^="mailto:"] i,
-  .social .contact-icons a[title*="email"] i {
+  /* Courriel (Rouge Gmail) */
+  .contact-icons a[title*="email" i],
+  .contact-icons a[href^="mailto:"] {
     color: #EA4335 !important;
   }
-  /* Couleur GitHub */
-  .social .contact-icons a[href*="github.com"] i {
-    color: #181717 !important;
+  /* GitHub (Noir officiel) */
+  .contact-icons a[title*="GitHub" i],
+  .contact-icons a[href*="github.com"] {
+    color: #24292F !important;
   }
-  /* Couleur LinkedIn */
-  .social .contact-icons a[href*="linkedin.com"] i {
+  /* LinkedIn (Bleu officiel) */
+  .contact-icons a[title*="LinkedIn" i],
+  .contact-icons a[href*="linkedin.com"] {
     color: #0A66C2 !important;
   }
-  /* Couleur Google Scholar */
-  .social .contact-icons a[href*="scholar.google"] i {
+  /* Google Scholar (Bleu Google) */
+  .contact-icons a[title*="Scholar" i],
+  .contact-icons a[href*="scholar.google"] {
     color: #4285F4 !important;
   }
 </style>
+
 
 

@@ -29,7 +29,30 @@ Feel free to explore my [research](/publications/) and my [CV](/cv/), or reach o
 
 <style>
   .social .contact-icons {
-    font-size: 2rem !important;
+    font-size: 2.2rem !important;
+  }
+  /* Couleur CV (Rouge PDF) */
+  .social .contact-icons a[href*=".pdf"] i,
+  .social .contact-icons a[title*="CV"] i {
+    color: #D32F2F !important;
+  }
+  /* Couleur Courriel */
+  .social .contact-icons a[href^="mailto:"] i,
+  .social .contact-icons a[title*="email"] i {
+    color: #EA4335 !important;
+  }
+  /* Couleur GitHub */
+  .social .contact-icons a[href*="github.com"] i {
+    color: #181717 !important;
+  }
+  /* Couleur LinkedIn */
+  .social .contact-icons a[href*="linkedin.com"] i {
+    color: #0A66C2 !important;
+  }
+  /* Couleur Google Scholar */
+  .social .contact-icons a[href*="scholar.google"] i {
+    color: #4285F4 !important;
   }
 </style>
+
 

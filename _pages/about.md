@@ -38,7 +38,7 @@ Feel free to explore my [research](/publications/) and my [CV](/cv/), or reach o
   /* 2. Supprimer le décalage en alignant la photo avec votre nom et ajuster sa taille */
   @media (min-width: 768px) {
     .profile {
-      width: 210px !important;
+      width: 250px !important;
       margin-top: -4.8rem !important;
     }
     .profile figure {

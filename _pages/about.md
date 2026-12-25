@@ -80,6 +80,17 @@ Feel free to explore my [research](/publications/) and my [CV](/cv/), or reach o
   .contact-icons a[href*="scholar.google"] {
     color: #4285F4 !important;
   }
+  /* Masquer le texte "ctrl k" tout en gardant la loupe */
+  #search-toggle {
+    font-size: 0 !important;
+  }
+  #search-toggle i,
+  #search-toggle svg {
+    font-size: 1.1rem !important;
+    width: 1.1rem !important;
+    height: 1.1rem !important;
+  }
+
 </style>
 
 

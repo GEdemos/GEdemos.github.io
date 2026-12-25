@@ -29,6 +29,7 @@ My research interests lie in **Macroeconomics**, **Monetary Policy**, and **Infl
 
 Feel free to explore my [research](/publications/) and my [CV](/cv/), or reach out via email for any questions or potential collaborations.
 
+
 <style>
   /* 1. Réduire les marges blanches de part et d'autre de la page */
   .container, div.mx-auto {
